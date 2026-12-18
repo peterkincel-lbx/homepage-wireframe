@@ -1,0 +1,16 @@
+/* LBX-BUTTONS-START: button colours from the Shortlist landing page (colours only) */
+html[lang] body .btn.btn-d,html[lang] body .btn.btn-d:hover,html[lang] body .spv-btn,html[lang] body .spv2 .spv-btn:hover,html[lang] body .dm-submit,html[lang] body .dm-submit:hover,html[lang] body .cta-grad .btn-d,html[lang] body .cta-grad .btn-d:hover,html[lang] body .mn-btn.p,html[data-nav="c"] body .topbar.light .vbbtn,html[data-nav="c"] body .topbar.light .vbbtn:hover{background:linear-gradient(115deg,#2DA1BA 0%,#0B8FA3 45%,#00707F 100%) !important;color:#FFFFFF !important}
+html[lang] body .dark .btn.btn-d,html[lang] body .dark .btn.btn-d:hover,html[lang] body .cta3 .btn.btn-d,html[lang] body .cta3 .btn.btn-d:hover,html[data-nav="c"] body .topbar:not(.light) .vbbtn,html[data-nav="c"] body .topbar:not(.light) .vbbtn:hover{background:linear-gradient(115deg,#96F1FE 0%,#5DD3E3 45%,#35C2D6 100%) !important;color:#06141A !important}
+html[lang] body .btn.btn-d:hover,html[lang] body .spv2 .spv-btn:hover,html[lang] body .dm-submit:hover,html[lang] body .cta-grad .btn-d:hover,html[data-nav="c"] body .topbar .vbbtn:hover{filter:brightness(1.08)}
+html[lang] body .dark .btn.btn-l,html[lang] body .cta3 .btn.btn-l,html[lang] body .dark .btn.btn-sec{background:#13262E !important;color:#FFFFFF !important}
+html[lang] body .dark .btn.btn-l:hover,html[lang] body .cta3 .btn.btn-l:hover,html[lang] body .dark .btn.btn-sec:hover{background:#1A323B !important}
+html[lang] body .mn-btn.s{background:#EEF2F5 !important;color:#111A21 !important}
+html[lang] body .f5-field.ok .btn{background:#E3F3F6 !important;color:#0C2A31 !important;filter:none}
+html[data-nav] body .vbbtn{font-weight:600 !important}
+/* hero secondary: outline only */
+html[lang] body .hero-pad .btn.btn-l,html[lang] body .cta3-btns .btn.btn-l{background:transparent !important;color:#FFFFFF !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.32) !important}
+html[lang] body .hero-pad .btn.btn-l:hover,html[lang] body .cta3-btns .btn.btn-l:hover{background:rgba(255,255,255,.06) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5) !important}
+/* light-section CTAs as secondary buttons: transparent, outline in text colour */
+html[lang] body .gs-int .gs-int-btn,html[lang] body section.trs2 .tb-btn,html[lang] body section.trs2 .tb-more .btn,html[lang] body .rvs-more .btn{background:transparent !important;color:#0B2A33 !important;box-shadow:inset 0 0 0 1px #0B2A33 !important;filter:none}
+html[lang] body .gs-int .gs-int-btn:hover,html[lang] body section.trs2 .tb-btn:hover,html[lang] body section.trs2 .tb-more .btn:hover,html[lang] body .rvs-more .btn:hover{background:rgba(11,42,51,.05) !important;color:#0B2A33 !important;box-shadow:inset 0 0 0 1px #0B2A33 !important;filter:none}
+/* LBX-BUTTONS-END */

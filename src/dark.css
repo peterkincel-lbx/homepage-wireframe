@@ -1,0 +1,37 @@
+/* LBX-DARK-START: dark section accents from the Shortlist landing page (colours only) */
+html[lang] body .scard.b{background-color:#06141A !important;background-image:radial-gradient(520px 420px at 100% 100%,rgba(53,194,214,.22),rgba(53,194,214,0) 70%) !important}
+html[lang] body .cta3{background-color:#06141A !important;background-image:radial-gradient(420px 360px at 100% 0%,rgba(124,218,231,.22),rgba(124,218,231,0) 70%),radial-gradient(700px 520px at 75% 40%,rgba(53,194,214,.10),rgba(53,194,214,0) 62%),linear-gradient(165deg,#071A20 0%,#05121A 55%,#040D11 100%) !important}
+html[lang] body .trv-l{background:#06141A !important}
+html[lang] body .trv-l::before{background:radial-gradient(420px 360px at 100% 0%,rgba(124,218,231,.26),rgba(124,218,231,0) 70%),radial-gradient(90% 60% at 50% 100%,rgba(53,194,214,.22),rgba(53,194,214,0) 70%) !important}
+/* light section headings like the LBX homepage: ink #0B2A33, solid teal highlight #1A93A7 */
+html[lang] body .h1,html[lang] body .h2{color:#0B2A33}
+html[lang] body .dark .h1,html[lang] body .dark .h2{color:#FFFFFF}
+html[lang] body .h1 span,html[lang] body .h2 span{background:none;-webkit-text-fill-color:currentColor;color:#1A93A7}
+html[lang] body .dark .h1 span,html[lang] body .dark .h2 span,html[lang] body .dm-l .dm-h span{background:linear-gradient(92deg,#C6F0F5 0%,#7CDAE7 60%,#5DD3E3 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#7CDAE7}
+/* light section grounds */
+html[lang] body section.light,html[lang] body section.gs,html[lang] body section.trs2{background-color:#EEF8FA !important}
+/* light product cards tuned to the #EEF8FA section ground */
+html[lang] body .scard.a{background-color:#DFEEF2 !important}
+html[lang] body .scard.a .asset,html[lang] body .scard.a .asset .az{background-color:#E6F3F6 !important;background-image:radial-gradient(900px 420px at 50% 0%,rgba(255,255,255,.9),rgba(255,255,255,0) 70%),radial-gradient(rgba(30,85,104,.15) .75px,transparent 1.05px) !important;background-size:auto,12px 12px !important}
+/* eyebrow labels like the LBX homepage: chevron mark, 600 weight, teal / cyan */
+html[lang] body .kick{font-weight:600;color:#2795AC}
+html[lang] body .kick i{width:12px;height:9px;flex:none;border-radius:0;background:currentColor !important;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 12 9%22%3E%3Cpath d=%22M0.000 2.070L1.945 0.125L6.930 5.111L10.055 1.985L12.000 3.930L6.930 9.000Z%22 fill=%22%23000%22 stroke=%22%23000%22 stroke-width=%22.2%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 12 9%22%3E%3Cpath d=%22M0.000 2.070L1.945 0.125L6.930 5.111L10.055 1.985L12.000 3.930L6.930 9.000Z%22 fill=%22%23000%22 stroke=%22%23000%22 stroke-width=%22.2%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E") center/contain no-repeat}
+html[lang] body .dark .kick,html[lang] body .dm-in .kick,html[lang] body .trv-l .kick{color:#4FD0E2}
+/* footer grey tiles use the light-section ground */
+html[lang] body footer .f5-news,html[lang] body footer .f5-phones,html[lang] body footer .f4-phones,html[lang] body footer .f5-so,html[lang] body footer .f5-social2 .f5-so,html[lang] body footer .f5-soc2 i,html[lang] body footer .f4-codes em,html[lang] body footer .f4-eu,html[lang] body footer .f4-g2,html[lang] body footer .f4-badge,html[lang] body footer .flang,html[lang] body footer .f5-trust > span,html[lang] body footer .flp .lp-i.on{background:#EEF8FA !important}
+html[lang] body footer .f5-so:hover,html[lang] body footer .f5-social2 .f5-so:hover{background:#E3F3F6 !important}
+/* LBX-DARK-END */
+/* "Shoppers hit a dead end" card: light-section ground, demo area in the same teal-grey as the suite assets */
+html[lang] body section.cmp .cmp-c:not(.on){background:#EEF8FA !important}
+html[lang] body section.cmp .cmp-c:not(.on) .cmp-demo{background-color:#E6F3F6 !important;background-image:radial-gradient(900px 420px at 50% 0%,rgba(255,255,255,.9),rgba(255,255,255,0) 70%),radial-gradient(rgba(30,85,104,.15) .75px,transparent 1.05px) !important;background-size:auto,12px 12px !important;box-shadow:inset 0 0 0 1px rgba(30,85,104,.10) !important}
+html[lang] body section.cmp .cmp-c:not(.on) .cmp-empty{background:#F4FAFB !important}
+html[lang] body section.cmp .cmp-c:not(.on) .cmp-out{background:#EEF8FA !important}
+html[lang] body section.cmp .cmp-c:not(.on) .cmp-oc.no i{background:#EEF8FA !important}
+/* light sections: headings and kickers as in the "Website Rebuild – Hero Section" prototype */
+html[lang] body section:not(.dark) .kick:not(.dm-in .kick):not(.trv-l .kick):not(.scard.b .kick):not(.dark .kick){color:#5D7180 !important;font-weight:500 !important}
+html[lang] body section:not(.dark) .kick:not(.dm-in .kick):not(.trv-l .kick):not(.scard.b .kick):not(.dark .kick) i{width:16px !important;height:16px !important;border-radius:4px !important;background:#007E90 !important;-webkit-mask:none !important;mask:none !important}
+html[lang] body section:not(.dark) .h2:not(.dm-in .h2):not(.trv-l .h2):not(.scard.b .h2):not(.dark .h2){color:#111A21 !important;-webkit-text-fill-color:#111A21 !important}
+html[lang] body section:not(.dark) .h2:not(.dm-in .h2):not(.trv-l .h2):not(.scard.b .h2):not(.dark .h2) span{background:linear-gradient(92deg,#0B2F37 0%,#00606E 55%,#007E90 100%) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent !important;color:transparent !important}
+/* dark sections: kickers as in the prototype (light cyan text, cyan square with a soft ring) */
+html[lang] body .dark .kick,html[lang] body .dm-in .kick,html[lang] body .trv-l .kick,html[lang] body .scard.b .kick{color:#96F1FE !important;font-weight:500 !important}
+html[lang] body .dark .kick i,html[lang] body .dm-in .kick i,html[lang] body .trv-l .kick i,html[lang] body .scard.b .kick i{width:16px !important;height:16px !important;border-radius:4px !important;background:#35C2D6 !important;box-shadow:none !important;-webkit-mask:none !important;mask:none !important}

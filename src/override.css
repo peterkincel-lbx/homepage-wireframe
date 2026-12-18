@@ -1,0 +1,12 @@
+/* LBX-RECOLOR-START */
+:root{--slate:#007E90;--dk-text:#AFC6CE;--dk-muted:#7F98A3}
+.btn-d,.bt.a,.kick i,.ttab.on,.tab.on,.step .n,.gs-n,.toast i,.tlink .ta,.cs-link i,.cs-foot .ta,.gsx-dots i.on,.gsx-bar i,.gs-line i,.mm-tx b em,.bb-ic{background:#007E90 !important}
+.btn-d:hover{background:#006A7A !important}
+.dark .btn-d,.cta3 .btn-d{background:#7CDAE7 !important;color:#06141A !important}
+.dark .btn-d:hover,.cta3 .btn-d:hover{background:#A6E8F1 !important}
+.dark .kick i{background:#7CDAE7 !important}
+.rv5-fg svg{fill:#007E90}
+.out.hi,.fk.dkk,.bt.a{background:#007E90 !important}
+.h1 span,.h2 span,.h3 span{background:linear-gradient(92deg,#007E90,#2DA1BA 55%,#35C2D6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.dark .h1 span,.dark .h2 span,.dark .h3 span{background:linear-gradient(92deg,#C6F0F5,#7CDAE7 60%,#5DD3E3);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+/* LBX-RECOLOR-END */

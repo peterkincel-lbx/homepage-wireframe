@@ -1,0 +1,46 @@
+/* LBX-FLUTE: fluted header layer + header gradient switch (data-bg="fluted" | "velaris") */
+.ds-bglayer{display:block;position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.ds-bglayer canvas{position:absolute;inset:0;width:100%;height:100%;display:none}
+html[data-bg="fluted"] .ds-bglayer{overflow:visible}
+html[data-bg="fluted"] .ds-bglayer .vx-flute{display:block;opacity:1;height:100%!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 10%,rgba(0,0,0,.6) 22%,#000 34%,rgba(0,0,0,.8) 46%,rgba(0,0,0,.52) 58%,rgba(0,0,0,.26) 69%,rgba(0,0,0,.09) 79%,rgba(0,0,0,.02) 86%,transparent 90%);mask-image:linear-gradient(180deg,transparent 0,transparent 10%,rgba(0,0,0,.6) 22%,#000 34%,rgba(0,0,0,.8) 46%,rgba(0,0,0,.52) 58%,rgba(0,0,0,.26) 69%,rgba(0,0,0,.09) 79%,rgba(0,0,0,.02) 86%,transparent 90%)}
+html[data-bg="fluted"] .aurora.au-hero > .lbx-velaris{display:none!important}
+html[data-bg="fluted"] .aurora.au-hero > i:not(.ds-dim){display:none!important}
+html[data-bg="velaris"] .ds-bglayer{display:none!important}
+/* header colours taken from the "Website Rebuild – Hero Section" prototype */
+html[data-nav] body .topbar.topbar.topbar:not(.scrolled):not(.open):not(.mopen) .vbnav.vbnav{background:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html[data-nav] body .topbar.topbar.topbar.scrolled:not(.open):not(.light) .vbnav.vbnav{background:#06141A!important}
+html[lang] body .hero-pad .kick{color:#96F1FE!important}
+html[lang] body .hero-pad .kick i{background:#35C2D6!important}
+html[lang] body .hero-pad .h1 span{background:linear-gradient(92deg,#C6F0F5 0%,#7CDAE7 55%,#35C2D6 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important}
+html[lang] body .hero-pad .lead{color:#AFD0D7!important}
+html[lang] body .hero-pad .btn.btn-l{background:rgba(150,241,254,.06)!important;color:#FFFFFF!important;box-shadow:inset 0 0 0 1px rgba(150,241,254,.22)!important}
+html[lang] body .hero-pad .btn.btn-l:hover{background:rgba(150,241,254,.10)!important;box-shadow:inset 0 0 0 1px rgba(150,241,254,.36)!important}
+/* aurora lights behind the header in fluted mode: soft top glow + dim ellipse behind the heading (as in the prototype) */
+html[data-bg="fluted"] .aurora.au-hero > i:nth-child(4){display:block!important;position:absolute!important;left:calc(50% - 24vw)!important;right:auto!important;top:-34vw!important;bottom:auto!important;width:48vw!important;height:48vw!important;border-radius:50%!important;background:radial-gradient(circle,rgba(53,194,214,.20),transparent 62%)!important;filter:blur(84px)!important;opacity:1!important;mix-blend-mode:screen;animation:none!important;transform:none!important}
+html[data-bg="fluted"] .aurora.au-hero > i.ds-dim{display:block!important;position:absolute!important;inset:0!important;width:auto!important;height:auto!important;filter:none!important;mix-blend-mode:normal!important;animation:none!important;transform:none!important;border-radius:0!important;background:radial-gradient(ellipse 820px 520px at 50% 300px,rgba(5,16,21,.55),rgba(5,16,21,.25) 55%,rgba(5,16,21,0) 100%)!important;pointer-events:none}
+html[data-bg="velaris"] .aurora.au-hero > i.ds-dim{display:none!important}
+
+/* mobile: same fluted geometry as the prototype (layer 520px taller than the header, same fade) */
+@media (max-width:900px){html[data-bg="fluted"] .ds-bglayer .vx-flute{height:calc(100% + 520px)!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 12%,rgba(0,0,0,.6) 26%,#000 39%,rgba(0,0,0,.78) 50%,rgba(0,0,0,.5) 61%,rgba(0,0,0,.26) 72%,rgba(0,0,0,.09) 84%,transparent 96%)!important;mask-image:linear-gradient(180deg,transparent 0,transparent 12%,rgba(0,0,0,.6) 26%,#000 39%,rgba(0,0,0,.78) 50%,rgba(0,0,0,.5) 61%,rgba(0,0,0,.26) 72%,rgba(0,0,0,.09) 84%,transparent 96%)!important}}
+/* mobile: solid secondary hero button so the fluted stripes don't show through (as in the prototype) */
+@media (max-width:900px){html[lang] body .hero-pad .btn.btn-l,html[lang] body .hero-pad .btn.btn-l:hover{background:#0F2129!important}}
+/* dim layer must cover the whole header (a 980px box left a visible vertical edge under the menu) */
+html[data-bg="fluted"] body .aurora.au-hero > i.ds-dim.ds-dim{left:0!important;top:0!important;right:0!important;bottom:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important}
+/* fluted also in the other animated sections (case studies, Book a demo card); Velaris keeps its own gradients there */
+html[data-bg="fluted"] .aurora.au-cs > .lbx-velaris,html[data-bg="fluted"] .aurora.au-cta > .lbx-velaris{display:none!important}
+html[data-bg="fluted"] .aurora .ds-bglayer.ds-bg-sec{overflow:hidden}
+html[data-bg="fluted"] .aurora .ds-bglayer.ds-bg-sec .vx-flute{height:calc(100% + 520px)!important;-webkit-mask-image:none!important;mask-image:none!important}
+html[data-bg="fluted"] .aurora.au-cs .ds-bglayer.ds-bg-sec{-webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.08) 10%,rgba(0,0,0,.3) 22%,rgba(0,0,0,.62) 34%,#000 48%,#000 66%,rgba(0,0,0,.62) 78%,rgba(0,0,0,.24) 89%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.08) 10%,rgba(0,0,0,.3) 22%,rgba(0,0,0,.62) 34%,#000 48%,#000 66%,rgba(0,0,0,.62) 78%,rgba(0,0,0,.24) 89%,transparent 100%)}
+html[data-bg="fluted"] .aurora.au-cta .ds-bglayer.ds-bg-sec{-webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.35) 18%,#000 45%,#000 100%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.35) 18%,#000 45%,#000 100%)}
+/* Book a demo card: secondary button styled like the one in the header */
+html[lang] body .cta3 .btn.btn-l{background:rgba(150,241,254,.06)!important;color:#FFFFFF!important;box-shadow:inset 0 0 0 1px rgba(150,241,254,.22)!important;border:0!important}
+html[lang] body .cta3 .btn.btn-l:hover{background:rgba(150,241,254,.10)!important;box-shadow:inset 0 0 0 1px rgba(150,241,254,.36)!important}
+@media (max-width:900px){html[lang] body .cta3 .btn.btn-l,html[lang] body .cta3 .btn.btn-l:hover{background:#0F2129!important}}
+
+@media (max-width:900px){html[data-bg="fluted"] .aurora .ds-bglayer.ds-bg-sec .vx-flute{height:calc(100% + 520px)!important;-webkit-mask-image:none!important;mask-image:none!important}}
+/* case studies: fluted only on the right and a bit higher */
+html[data-bg="fluted"] .aurora.au-cs .ds-bglayer.ds-bg-sec .vx-flute{top:-200px!important}
+html[data-bg="fluted"] .aurora.au-cs .ds-bglayer.ds-bg-sec{-webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) 8%,rgba(0,0,0,.75) 18%,#000 28%,#000 50%,rgba(0,0,0,.6) 64%,rgba(0,0,0,.22) 78%,transparent 90%),linear-gradient(90deg,transparent 0,transparent 38%,rgba(0,0,0,.35) 52%,rgba(0,0,0,.8) 66%,#000 80%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) 8%,rgba(0,0,0,.75) 18%,#000 28%,#000 50%,rgba(0,0,0,.6) 64%,rgba(0,0,0,.22) 78%,transparent 90%),linear-gradient(90deg,transparent 0,transparent 38%,rgba(0,0,0,.35) 52%,rgba(0,0,0,.8) 66%,#000 80%);mask-composite:intersect}
+/* hero lead: two lines on desktop */
+html[lang] body .hero-pad .lead.lbx-lead2{max-width:1000px !important;text-wrap:balance}
+@media (max-width:1100px){html[lang] body .hero-pad .lead.lbx-lead2 .lbx-br{display:none}html[lang] body .hero-pad .lead.lbx-lead2{max-width:720px !important}}

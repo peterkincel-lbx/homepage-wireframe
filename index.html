@@ -5953,6 +5953,7 @@ function setG(v){v=v==="velaris"?"velaris":"fluted";d.querySelectorAll("[data-hb
 document.documentElement.style.visibility="";})();}
   function fail(){if(done)return;done=true;try{f.remove()}catch(e){}peek()}
   addEventListener("message",function(e){if(done||!e.data||e.data!=="lbx-ok")return;done=true;try{f.remove()}catch(x){}var s=new TextDecoder().decode(Uint8Array.from(atob(window.__SHELL_B64),function(c){return c.charCodeAt(0)}));setTimeout(function(){document.open();document.write(s);document.close()},0)});
+  if(/\.github\.io$/.test(location.hostname)){done=true;peek();return}
   try{f.srcdoc='<!doctype html><script>parent.postMessage("lbx-ok","*")<\/script>';document.body.appendChild(f)}catch(e){fail()}
   setTimeout(fail,20000);
 })();</script>

@@ -1,0 +1,15 @@
+/* LBX-VELARIS: hero background only, top part */
+.aurora.au-hero .lbx-velaris{position:absolute;left:0;top:0;width:100%;height:820px;display:block;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 48%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 48%,transparent 100%)}
+@media (max-width:759px){.aurora.au-hero .lbx-velaris{height:760px;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 55%,transparent 100%)}}
+.aurora.au-hero.has-velaris > i,.aurora.au-cs.has-velaris > i,.aurora.au-cta.has-velaris > i{display:none !important}
+
+/* same animated gradient behind the case studies section, faded at the top and bottom */
+.aurora.au-cs .lbx-velaris--cs{height:100%;-webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.06) 6%,rgba(0,0,0,.2) 13%,rgba(0,0,0,.42) 20%,rgba(0,0,0,.66) 27%,rgba(0,0,0,.86) 34%,#000 42%,#000 58%,rgba(0,0,0,.86) 66%,rgba(0,0,0,.66) 73%,rgba(0,0,0,.42) 80%,rgba(0,0,0,.2) 87%,rgba(0,0,0,.06) 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.06) 6%,rgba(0,0,0,.2) 13%,rgba(0,0,0,.42) 20%,rgba(0,0,0,.66) 27%,rgba(0,0,0,.86) 34%,#000 42%,#000 58%,rgba(0,0,0,.86) 66%,rgba(0,0,0,.66) 73%,rgba(0,0,0,.42) 80%,rgba(0,0,0,.2) 87%,rgba(0,0,0,.06) 94%,transparent 100%)}
+@media (max-width:759px){.aurora.au-cs .lbx-velaris--cs{height:100%}}
+
+/* same gradient inside the Book a demo card */
+.aurora.au-cta .lbx-velaris--cta{height:100%;-webkit-mask-image:none;mask-image:none}
+
+.aurora.au-cs.has-velaris{-webkit-mask-image:none !important;mask-image:none !important}
+/* every gradient canvas fills its section exactly (prevents it growing on resize / high-DPI screens) */
+.aurora .lbx-velaris{position:absolute !important;left:0 !important;top:0 !important;width:100% !important;max-width:100% !important;display:block;pointer-events:none}
